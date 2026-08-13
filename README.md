@@ -17,10 +17,10 @@ I am a fourth-year Ph.D. candidate in the [Visual Computing Lab](https://polyu-v
 
 My research focuses on building **reliable multimodal systems** that can recognize uncertainty, adapt under distribution shifts, and reason safely in open-world environments.
 
-- **Open-world perception:** OOD detection and uncertainty estimation with VLMs and MLLMs
-- **Adaptive intelligence:** zero-shot and noisy test-time adaptation
-- **Multimodal reliability:** out-of-context understanding, robustness, and trustworthy evaluation
-- **Efficient adaptation:** prompt learning, negative semantics, and training-free distribution modeling
+- **Reliable Agent:** Self-Evolving Agents, Recursive Self-Improvement Agents
+- **Trustworthy Perception:** OOD detection and test-time adaptation with VLMs and MLLMs
+- **MLLM Evaluation:** out-of-context understanding, robustness, and trustworthy evaluation
+- **Medical AI:** Medical MLLM, Medical Agent
 
 ## Research Highlights
 
